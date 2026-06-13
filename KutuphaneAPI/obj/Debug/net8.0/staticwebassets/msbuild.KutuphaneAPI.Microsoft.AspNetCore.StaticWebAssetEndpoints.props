@@ -1,0 +1,40 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/KutuphaneAPI/index.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-VxbmNgRUFM7afiFslkFIE0BEuwNv0VpnY3jynXOr164="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"23611"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022VxbmNgRUFM7afiFslkFIE0BEuwNv0VpnY3jynXOr164=\u0022"},{"Name":"Last-Modified","Value":"Thu, 11 Jun 2026 11:55:06 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/KutuphaneAPI/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-/XHJ8KBs7ovEXIaG0aGfKOqhj\u002B1/5f11VL1A6a9166E="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"29469"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022/XHJ8KBs7ovEXIaG0aGfKOqhj\u002B1/5f11VL1A6a9166E=\u0022"},{"Name":"Last-Modified","Value":"Thu, 11 Jun 2026 11:54:53 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/KutuphaneAPI/index.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-0eQJZWgwkUbjE3J2ew8DQGY3cUcxq88Nz8Suw5jRlsU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"33318"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u00220eQJZWgwkUbjE3J2ew8DQGY3cUcxq88Nz8Suw5jRlsU=\u0022"},{"Name":"Last-Modified","Value":"Thu, 11 Jun 2026 11:55:22 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/KutuphaneAPI/index.lphw02844a.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"lphw02844a"},{"Name":"integrity","Value":"sha256-VxbmNgRUFM7afiFslkFIE0BEuwNv0VpnY3jynXOr164="},{"Name":"label","Value":"_content/KutuphaneAPI/index.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"23611"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022VxbmNgRUFM7afiFslkFIE0BEuwNv0VpnY3jynXOr164=\u0022"},{"Name":"Last-Modified","Value":"Thu, 11 Jun 2026 11:55:06 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/KutuphaneAPI/index.r91vf5ipvi.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"r91vf5ipvi"},{"Name":"integrity","Value":"sha256-0eQJZWgwkUbjE3J2ew8DQGY3cUcxq88Nz8Suw5jRlsU="},{"Name":"label","Value":"_content/KutuphaneAPI/index.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"33318"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u00220eQJZWgwkUbjE3J2ew8DQGY3cUcxq88Nz8Suw5jRlsU=\u0022"},{"Name":"Last-Modified","Value":"Thu, 11 Jun 2026 11:55:22 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/KutuphaneAPI/index.ryqu22mfbj.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ryqu22mfbj"},{"Name":"integrity","Value":"sha256-/XHJ8KBs7ovEXIaG0aGfKOqhj\u002B1/5f11VL1A6a9166E="},{"Name":"label","Value":"_content/KutuphaneAPI/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"29469"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022/XHJ8KBs7ovEXIaG0aGfKOqhj\u002B1/5f11VL1A6a9166E=\u0022"},{"Name":"Last-Modified","Value":"Thu, 11 Jun 2026 11:54:53 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

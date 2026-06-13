@@ -1,0 +1,7 @@
+C:\Users\hilal\OneDrive\Desktop\KutuphaneAPI\obj\Debug\net8.0\KutuphaneAPI.csproj.AssemblyReference.cache
+C:\Users\hilal\OneDrive\Desktop\KutuphaneAPI\obj\Debug\net8.0\KutuphaneAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hilal\OneDrive\Desktop\KutuphaneAPI\obj\Debug\net8.0\KutuphaneAPI.AssemblyInfoInputs.cache
+C:\Users\hilal\OneDrive\Desktop\KutuphaneAPI\obj\Debug\net8.0\KutuphaneAPI.AssemblyInfo.cs
+C:\Users\hilal\OneDrive\Desktop\KutuphaneAPI\obj\Debug\net8.0\KutuphaneAPI.csproj.CoreCompileInputs.cache
+C:\Users\hilal\OneDrive\Desktop\KutuphaneAPI\obj\Debug\net8.0\KutuphaneAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\hilal\OneDrive\Desktop\KutuphaneAPI\obj\Debug\net8.0\KutuphaneAPI.MvcApplicationPartsAssemblyInfo.cache

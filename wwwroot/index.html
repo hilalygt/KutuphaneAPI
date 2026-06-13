@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KutuphaneAPI - Proje Yönetim ve Kütüphane Paneli</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fa-solid fa-book-bookmark"></i>
+                    <span>KutuphaneAPI</span>
+                </div>
+                <div class="subtitle">Yönetim Paneli</div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="nav-item active" data-tab="overview">
+                        <i class="fa-solid fa-chart-pie"></i>
+                        <span>Genel Durum</span>
+                    </li>
+                    <li class="nav-item" data-tab="gantt">
+                        <i class="fa-solid fa-chart-gantt"></i>
+                        <span>Gantt Şeması</span>
+                    </li>
+                    <li class="nav-item" data-tab="reports">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                        <span>Raporlar</span>
+                    </li>
+                    <li class="nav-item" data-tab="budget">
+                        <i class="fa-solid fa-wallet"></i>
+                        <span>Bütçe ve Finans</span>
+                    </li>
+                    <li class="nav-item" data-tab="library">
+                        <i class="fa-solid fa-book-open"></i>
+                        <span>Kütüphane İşlemleri</span>
+                    </li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="status-indicator">
+                    <span class="pulse-dot"></span>
+                    <span>Sistem Çevrimiçi</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="top-header">
+                <div class="header-title">
+                    <h1 id="page-title">Genel Durum</h1>
+                    <p id="page-subtitle">Projenin genel ilerlemesi ve kavramsal detayları</p>
+                </div>
+                <div class="header-meta">
+                    <div class="date-badge">
+                        <i class="fa-regular fa-calendar"></i>
+                        <span id="current-date">--.--.----</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- TAB 1: OVERVIEW -->
+            <section id="tab-overview" class="tab-content active">
+                <!-- Stat Cards -->
+                <div class="metrics-grid">
+                    <div class="metric-card card-glow-emerald">
+                        <div class="metric-icon bg-emerald-light">
+                            <i class="fa-solid fa-bars-progress"></i>
+                        </div>
+                        <div class="metric-details">
+                            <h3>Proje Tamamlanma</h3>
+                            <div class="progress-container-mini">
+                                <span class="metric-value" id="overall-progress-text">0%</span>
+                                <div class="progress-bar-bg-mini">
+                                    <div class="progress-bar-fill-mini" id="overall-progress-bar" style="width: 0%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="metric-card card-glow-indigo">
+                        <div class="metric-icon bg-indigo-light">
+                            <i class="fa-solid fa-scale-balanced"></i>
+                        </div>
+                        <div class="metric-details">
+                            <h3>Net Bütçe</h3>
+                            <span class="metric-value" id="net-budget-text">0,00 ₺</span>
+                            <span class="metric-sub" id="budget-summary-sub">0 ₺ Gelir / 0 ₺ Gider</span>
+                        </div>
+                    </div>
+                    <div class="metric-card card-glow-blue">
+                        <div class="metric-icon bg-blue-light">
+                            <i class="fa-solid fa-book"></i>
+                        </div>
+                        <div class="metric-details">
+                            <h3>Toplam Kitap</h3>
+                            <span class="metric-value" id="total-books-text">0</span>
+                            <span class="metric-sub" id="active-borrows-sub">0 adet aktif ödünçte</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conceptual Guide -->
+                <div class="info-layout-grid">
+                    <!-- Project Definition -->
+                    <div class="panel-card text-card">
+                        <div class="card-header">
+                            <h2><i class="fa-solid fa-circle-info text-primary"></i> Proje ve Kapsam Nedir?</h2>
+                        </div>
+                        <div class="card-body text-content">
+                            <p><strong>Proje</strong>, belirli bir başlangıç ve bitiş tarihi olan, benzersiz bir ürün, hizmet veya sonuç üretmek üzere üstlenilen geçici bir çabadır. Rutin operasyonlardan farklı olarak kendine özgü hedefleri, bütçesi ve kısıtları bulunur.</p>
+                            <p>Bizim projemiz <strong>KutuphaneAPI</strong>, modern bir kütüphane yönetim sistemidir. Kitap ekleme, üye yönetimi, kitap ödünç alma ve iade etme süreçlerini otomatize etmeyi hedefleyen RESTful bir web servis projesidir.</p>
+                            <blockquote>
+                                <strong>Kullanılan Prompt:</strong><br>
+                                <em>"KutuphaneAPI isimli bir projem var; bu proje ile kütüphane sistemi tasarlamayı hedefliyorum. Projemin içeriğine uygun bir proje yönetim yazılımı (Jira, Trello, Microsoft Project vb.) yapmak istiyorum. Hangi yazılımın hangi özelliği benim projeme uygunsa onu ekleyelim. Bana uygun bir proje yönetim yazılımı oluştur."</em>
+                            </blockquote>
+                        </div>
+                    </div>
+
+                    <!-- Critical Path -->
+                    <div class="panel-card text-card">
+                        <div class="card-header">
+                            <h2><i class="fa-solid fa-route text-warning"></i> Kritik Yol ve Bolluk Süresi</h2>
+                        </div>
+                        <div class="card-body text-content">
+                            <p><strong>Kritik Yol (Critical Path Method - CPM)</strong>, bir projenin tamamlanabilmesi için sırasıyla bitirilmesi gereken en uzun bağımlı görevler zinciridir. Kritik yol üzerindeki herhangi bir görevin gecikmesi, <strong>tüm projenin teslim tarihini doğrudan geciktirir</strong>. Kritik yol görevlerinin <em>bolluk süresi sıfırdır</em>.</p>
+                            <p><strong>Bolluk Süresi (Slack / Float)</strong>, bir görevin proje bitiş tarihini veya kendisinden sonraki ardıl görevlerin başlangıç tarihini geciktirmeden ne kadar süreyle ertelenebileceğini gösterir.</p>
+                            
+                            <div class="alert-box note">
+                                <div class="alert-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                                <div class="alert-msg">
+                                    <strong>KutuphaneAPI Kritik Yol Haritası:</strong><br>
+                                    <span>Gereksinim Analizi (3g) ➔ DB Tasarımı (2g) ➔ Backend Kodlama (4g) ➔ Gantt Paneli Kodlama (3g) ➔ Test & Canlıya Alma (2g) = <strong>Toplam 14 Gün (Kritik Yol)</strong>.</span>
+                                </div>
+                            </div>
+                            <div class="slack-badges">
+                                <div class="slack-badge">
+                                    <span class="badge-title">UI/UX Tasarım Görevi:</span>
+                                    <span class="badge-value success">2 Gün Bolluk Süresi</span>
+                                </div>
+                                <div class="slack-badge">
+                                    <span class="badge-title">Kitap & Ödünç Entegrasyonu:</span>
+                                    <span class="badge-value success">1 Gün Bolluk Süresi</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tasks Progress Summary -->
+                <div class="panel-card mt-4">
+                    <div class="card-header flex-header">
+                        <h2><i class="fa-solid fa-list-check text-emerald"></i> Proje Görev Durumları ve İlerleme</h2>
+                        <span class="badge badge-emerald" id="tasks-summary-count">0 Görev</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="tasks-table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Görev Adı</th>
+                                        <th>Sorumlu</th>
+                                        <th>Başlangıç - Bitiş</th>
+                                        <th>Süre</th>
+                                        <th>İlerleme</th>
+                                        <th>Durum</th>
+                                        <th>Kritik Yol?</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="overview-tasks-list">
+                                    <!-- Dynamic -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 2: GANTT CHART -->
+            <section id="tab-gantt" class="tab-content">
+                <div class="panel-card">
+                    <div class="card-header flex-header">
+                        <h2>Gantt Şeması Görünümü</h2>
+                        <div class="btn-group">
+                            <button class="btn btn-primary active" id="btn-gantt-tasks"><i class="fa-solid fa-tasks"></i> Göreve Göre</button>
+                            <button class="btn btn-secondary" id="btn-gantt-members"><i class="fa-solid fa-users"></i> Ekip Üyelerine Göre</button>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <!-- Gantt Timeline Guide -->
+                        <div class="gantt-timeline-container">
+                            <!-- Visual timeline populated by JS -->
+                            <div class="gantt-chart" id="gantt-chart-render">
+                                <!-- Dynamic Gantt -->
+                            </div>
+                        </div>
+                        <div class="gantt-legend">
+                            <div class="legend-item"><span class="legend-dot critical"></span> Kritik Yol Görevi</div>
+                            <div class="legend-item"><span class="legend-dot normal"></span> Standart Görev</div>
+                            <div class="legend-item"><span class="legend-dot completed"></span> %100 Tamamlanmış</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 3: REPORTS -->
+            <section id="tab-reports" class="tab-content">
+                <div class="panel-card">
+                    <div class="card-header flex-header no-print">
+                        <h2>Rapor Oluşturucu ve Çıktılar</h2>
+                        <button class="btn btn-success" onclick="window.print()"><i class="fa-solid fa-print"></i> Raporu Yazdır / PDF Kaydet</button>
+                    </div>
+                    <div class="card-body print-area">
+                        <div class="report-print-header">
+                            <h1>KutuphaneAPI PROJE RAPORU</h1>
+                            <p>Rapor Tarihi: <span id="report-date">--.--.----</span> | Durum: Devam Ediyor</p>
+                            <hr class="report-divider">
+                        </div>
+
+                        <!-- Sub-Report 1: Görevler -->
+                        <div class="report-section">
+                            <h3>1. Proje Görevleri Durum Raporu</h3>
+                            <table class="report-table">
+                                <thead>
+                                    <tr>
+                                        <th>Görev Adı</th>
+                                        <th>Sorumlu</th>
+                                        <th>Süre (Gün)</th>
+                                        <th>İlerleme (%)</th>
+                                        <th>Kritik Yol</th>
+                                        <th>Bolluk Süresi</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="report-tasks-body">
+                                    <!-- Dynamic -->
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Sub-Report 2: Ekip Üyeleri -->
+                        <div class="report-section mt-4">
+                            <h3>2. Proje Ekip Dağılımı ve Efor Raporu</h3>
+                            <table class="report-table">
+                                <thead>
+                                    <tr>
+                                        <th>Ad Soyad</th>
+                                        <th>Rol</th>
+                                        <th>Katılım Oranı (%)</th>
+                                        <th>Günlük Ücret (TL)</th>
+                                        <th>Toplam Atanan Görev</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="report-members-body">
+                                    <!-- Dynamic -->
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Sub-Report 3: Finansal Rapor -->
+                        <div class="report-section mt-4">
+                            <h3>3. Finansal Bütçe Durum Raporu</h3>
+                            <div class="report-financial-summary">
+                                <div class="fin-box">
+                                    <span>Toplam Gelir</span>
+                                    <strong id="report-total-income" class="text-emerald">0 ₺</strong>
+                                </div>
+                                <div class="fin-box">
+                                    <span>Toplam Gider</span>
+                                    <strong id="report-total-expense" class="text-danger">0 ₺</strong>
+                                </div>
+                                <div class="fin-box">
+                                    <span>Net Bütçe</span>
+                                    <strong id="report-net-budget" class="text-primary">0 ₺</strong>
+                                </div>
+                            </div>
+                            <table class="report-table mt-3">
+                                <thead>
+                                    <tr>
+                                        <th>Açıklama</th>
+                                        <th>Kategori</th>
+                                        <th>Tür</th>
+                                        <th>Tarih</th>
+                                        <th>Tutar</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="report-budget-body">
+                                    <!-- Dynamic -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 4: BUDGET -->
+            <section id="tab-budget" class="tab-content">
+                <div class="info-layout-grid">
+                    <!-- Ledger Card -->
+                    <div class="panel-card">
+                        <div class="card-header flex-header">
+                            <h2>Bütçe Defteri (Gelir & Giderler)</h2>
+                            <span class="badge badge-indigo" id="budget-item-count">0 İşlem</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="budget-summary-banner">
+                                <div class="sum-item text-emerald">
+                                    <i class="fa-solid fa-arrow-trend-up"></i>
+                                    <div>
+                                        <span>Toplam Gelir</span>
+                                        <h4 id="budget-sum-income">0,00 ₺</h4>
+                                    </div>
+                                </div>
+                                <div class="sum-item text-danger">
+                                    <i class="fa-solid fa-arrow-trend-down"></i>
+                                    <div>
+                                        <span>Toplam Gider</span>
+                                        <h4 id="budget-sum-expense">0,00 ₺</h4>
+                                    </div>
+                                </div>
+                                <div class="sum-item text-primary">
+                                    <i class="fa-solid fa-wallet"></i>
+                                    <div>
+                                        <span>Kalan Net Bütçe</span>
+                                        <h4 id="budget-sum-net">0,00 ₺</h4>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="tasks-table-container mt-4">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Açıklama</th>
+                                            <th>Kategori</th>
+                                            <th>Tarih</th>
+                                            <th>Tür</th>
+                                            <th>Tutar</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="budget-list-body">
+                                        <!-- Dynamic -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Add Transaction Card -->
+                    <div class="panel-card">
+                        <div class="card-header">
+                            <h2>Yeni İşlem Ekle</h2>
+                        </div>
+                        <div class="card-body">
+                            <form id="form-add-transaction" class="modern-form">
+                                <div class="form-group">
+                                    <label for="tx-description">Açıklama</label>
+                                    <input type="text" id="tx-description" placeholder="Örn: Azure Server Ücreti" required>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="tx-type">Tür</label>
+                                        <select id="tx-type" required>
+                                            <option value="Expense">Gider (Expense)</option>
+                                            <option value="Income">Gelir (Income)</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="tx-category">Kategori</label>
+                                        <select id="tx-category" required>
+                                            <option value="Personel">Personel (Maaş vb)</option>
+                                            <option value="Altyapı">Altyapı (Bulut, Sunucu vb)</option>
+                                            <option value="Tasarım Araçları">Tasarım Araçları</option>
+                                            <option value="Fonlama">Fonlama & Yatırım</option>
+                                            <option value="Diğer">Diğer</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="tx-amount">Tutar (TL)</label>
+                                    <div class="input-prefix-wrapper">
+                                        <span class="prefix">₺</span>
+                                        <input type="number" id="tx-amount" min="1" step="any" placeholder="0.00" required>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-indigo btn-block"><i class="fa-solid fa-plus"></i> Bütçeye Ekle</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 5: LIBRARY OPERATIONS -->
+            <section id="tab-library" class="tab-content">
+                <!-- Library Layout Grid -->
+                <div class="info-layout-grid">
+                    <!-- Left: Forms -->
+                    <div class="flex-column-gap">
+                        <!-- Add Book Panel -->
+                        <div class="panel-card">
+                            <div class="card-header">
+                                <h2><i class="fa-solid fa-plus text-primary"></i> Kitap Ekle</h2>
+                            </div>
+                            <div class="card-body">
+                                <form id="form-add-book" class="modern-form">
+                                    <div class="form-group">
+                                        <label for="book-title">Kitap Adı</label>
+                                        <input type="text" id="book-title" placeholder="Kitap Başlığı" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="book-author">Yazar</label>
+                                        <input type="text" id="book-author" placeholder="Yazar Adı" required>
+                                    </div>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="book-category">Kategori</label>
+                                            <input type="text" id="book-category" placeholder="Tarih, Bilim Kurgu vb." required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="book-year">Yayın Yılı</label>
+                                            <input type="number" id="book-year" min="1000" max="2100" placeholder="Örn: 1984" required>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="book-image">Resim URL (Opsiyonel)</label>
+                                        <input type="url" id="book-image" placeholder="https://unsplash.com/...">
+                                    </div>
+                                    <button type="submit" class="btn btn-primary btn-block"><i class="fa-solid fa-save"></i> Kitabı Veritabanına Ekle</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Borrow Book Panel -->
+                        <div class="panel-card">
+                            <div class="card-header">
+                                <h2><i class="fa-solid fa-hand-holding-hand text-warning"></i> Kitap Ödünç Al</h2>
+                            </div>
+                            <div class="card-body">
+                                <form id="form-borrow-book" class="modern-form">
+                                    <div class="form-group">
+                                        <label for="borrow-user">Üye (Kullanıcı)</label>
+                                        <select id="borrow-user" required>
+                                            <option value="">-- Üye Seçin --</option>
+                                            <!-- Dynamic options -->
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="borrow-book">Kitap</label>
+                                        <select id="borrow-book" required>
+                                            <option value="">-- Kitap Seçin --</option>
+                                            <!-- Dynamic options -->
+                                        </select>
+                                    </div>
+                                    <button type="submit" class="btn btn-warning btn-block"><i class="fa-solid fa-key"></i> Kitabı Ödünç Ver</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Books Grid & Borrows -->
+                    <div class="flex-column-gap">
+                        <!-- Books List -->
+                        <div class="panel-card flex-grow-card">
+                            <div class="card-header flex-header">
+                                <h2>Kütüphanedeki Kitaplar</h2>
+                                <span class="badge badge-primary" id="books-count-badge">0 Kitap</span>
+                            </div>
+                            <div class="card-body overflow-body">
+                                <div class="books-display-grid" id="books-grid">
+                                    <!-- Dynamic Book Cards -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Borrow History Panel -->
+                <div class="panel-card mt-4">
+                    <div class="card-header flex-header">
+                        <h2>Ödünç Alma Geçmişi ve İade Durumu</h2>
+                        <span class="badge badge-warning" id="borrows-count-badge">0 İşlem</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="tasks-table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>İşlem ID</th>
+                                        <th>Kullanıcı</th>
+                                        <th>Kitap</th>
+                                        <th>Ödünç Tarihi</th>
+                                        <th>İade Tarihi</th>
+                                        <th>Durum</th>
+                                        <th>Aksiyon</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="borrows-history-body">
+                                    <!-- Dynamic Borrows Rows -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="index.js"></script>
+</body>
+</html>

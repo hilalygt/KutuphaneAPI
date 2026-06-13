@@ -1,0 +1,167 @@
+{
+  "Tasks": [
+    {
+      "Id": 1,
+      "Name": "Gereksinim Analizi ve Proje Tan\u0131mlama",
+      "StartDate": "2026-06-01",
+      "EndDate": "2026-06-03",
+      "Duration": 3,
+      "Progress": 100,
+      "TeamMember": "Ahmet Y\u0131lmaz",
+      "Dependencies": [],
+      "IsCritical": true,
+      "SlackTime": 0
+    },
+    {
+      "Id": 2,
+      "Name": "Veritaban\u0131 Modelleme (EF Core Migrations)",
+      "StartDate": "2026-06-04",
+      "EndDate": "2026-06-05",
+      "Duration": 2,
+      "Progress": 100,
+      "TeamMember": "Mehmet Demir",
+      "Dependencies": [
+        1
+      ],
+      "IsCritical": true,
+      "SlackTime": 0
+    },
+    {
+      "Id": 3,
+      "Name": "Backend API Geli\u015Ftirme (Controllers)",
+      "StartDate": "2026-06-06",
+      "EndDate": "2026-06-09",
+      "Duration": 4,
+      "Progress": 100,
+      "TeamMember": "Ahmet Y\u0131lmaz",
+      "Dependencies": [
+        2
+      ],
+      "IsCritical": true,
+      "SlackTime": 0
+    },
+    {
+      "Id": 4,
+      "Name": "Frontend Aray\u00FCz Tasar\u0131m\u0131 (HTML \u0026 CSS)",
+      "StartDate": "2026-06-06",
+      "EndDate": "2026-06-07",
+      "Duration": 2,
+      "Progress": 100,
+      "TeamMember": "Elif Kaya",
+      "Dependencies": [
+        2
+      ],
+      "IsCritical": false,
+      "SlackTime": 2
+    },
+    {
+      "Id": 5,
+      "Name": "Proje Y\u00F6netim Paneli Entegrasyonu (JS \u0026 Charts)",
+      "StartDate": "2026-06-10",
+      "EndDate": "2026-06-12",
+      "Duration": 3,
+      "Progress": 80,
+      "TeamMember": "Elif Kaya",
+      "Dependencies": [
+        3,
+        4
+      ],
+      "IsCritical": true,
+      "SlackTime": 0
+    },
+    {
+      "Id": 6,
+      "Name": "Kitap Ekleme \u0026 \u00D6d\u00FCn\u00E7 Verme Entegrasyonu",
+      "StartDate": "2026-06-10",
+      "EndDate": "2026-06-11",
+      "Duration": 2,
+      "Progress": 70,
+      "TeamMember": "Ahmet Y\u0131lmaz",
+      "Dependencies": [
+        3,
+        4
+      ],
+      "IsCritical": false,
+      "SlackTime": 1
+    },
+    {
+      "Id": 7,
+      "Name": "Test ve Da\u011F\u0131t\u0131m (Deployment)",
+      "StartDate": "2026-06-13",
+      "EndDate": "2026-06-14",
+      "Duration": 2,
+      "Progress": 0,
+      "TeamMember": "Mehmet Demir",
+      "Dependencies": [
+        5,
+        6
+      ],
+      "IsCritical": true,
+      "SlackTime": 0
+    }
+  ],
+  "Members": [
+    {
+      "Name": "Ahmet Y\u0131lmaz",
+      "Role": "Proje Y\u00F6neticisi \u0026 Backend Geli\u015Ftirici",
+      "Allocation": 100,
+      "Rate": 1500
+    },
+    {
+      "Name": "Elif Kaya",
+      "Role": "Frontend Geli\u015Ftirici \u0026 UI Tasar\u0131mc\u0131",
+      "Allocation": 100,
+      "Rate": 1200
+    },
+    {
+      "Name": "Mehmet Demir",
+      "Role": "Veritaban\u0131 Y\u00F6neticisi \u0026 QA",
+      "Allocation": 50,
+      "Rate": 1000
+    }
+  ],
+  "Budget": [
+    {
+      "Type": "Income",
+      "Description": "\u00DCniversite K\u00FCt\u00FCphane Fonu (Sponsorluk)",
+      "Amount": 150000,
+      "Date": "2026-06-01",
+      "Category": "Fonlama"
+    },
+    {
+      "Type": "Income",
+      "Description": "\u0130lk Sermaye / Kurucu Katk\u0131s\u0131",
+      "Amount": 50000,
+      "Date": "2026-06-01",
+      "Category": "Yat\u0131r\u0131m"
+    },
+    {
+      "Type": "Expense",
+      "Description": "Geli\u015Ftirici Maa\u015Flar\u0131 (Haziran)",
+      "Amount": 65000,
+      "Date": "2026-06-05",
+      "Category": "Personel"
+    },
+    {
+      "Type": "Expense",
+      "Description": "PostgreSQL Cloud Database (Ayl\u0131k)",
+      "Amount": 4200,
+      "Date": "2026-06-02",
+      "Category": "Altyap\u0131"
+    },
+    {
+      "Type": "Expense",
+      "Description": "Hosting \u0026 SSL Lisanslar\u0131 (Vercel \u0026 Azure)",
+      "Amount": 3500,
+      "Date": "2026-06-03",
+      "Category": "Altyap\u0131"
+    },
+    {
+      "Type": "Expense",
+      "Description": "UI/UX Tasar\u0131m \u015Eablonlar\u0131 \u0026 Lisanslar\u0131",
+      "Amount": 2800,
+      "Date": "2026-06-04",
+      "Category": "Tasar\u0131m Ara\u00E7lar\u0131"
+    }
+  ]
+}

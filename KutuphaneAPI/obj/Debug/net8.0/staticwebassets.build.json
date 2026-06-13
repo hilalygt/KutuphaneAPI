@@ -1,0 +1,331 @@
+{
+  "Version": 1,
+  "Hash": "FmSrN4PMge4j5wwmlfzyd6E5AtNN2rSogfCT4x5LKWI=",
+  "Source": "KutuphaneAPI",
+  "BasePath": "_content/KutuphaneAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "KutuphaneAPI\\wwwroot",
+      "Source": "KutuphaneAPI",
+      "ContentRoot": "C:\\Users\\hilal\\OneDrive\\Desktop\\KutuphaneAPI\\KutuphaneAPI\\wwwroot\\",
+      "BasePath": "_content/KutuphaneAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\hilal\\OneDrive\\Desktop\\KutuphaneAPI\\KutuphaneAPI\\wwwroot\\index.css",
+      "SourceId": "KutuphaneAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\hilal\\OneDrive\\Desktop\\KutuphaneAPI\\KutuphaneAPI\\wwwroot\\",
+      "BasePath": "_content/KutuphaneAPI",
+      "RelativePath": "index#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "lphw02844a",
+      "Integrity": "VxbmNgRUFM7afiFslkFIE0BEuwNv0VpnY3jynXOr164=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.css"
+    },
+    {
+      "Identity": "C:\\Users\\hilal\\OneDrive\\Desktop\\KutuphaneAPI\\KutuphaneAPI\\wwwroot\\index.html",
+      "SourceId": "KutuphaneAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\hilal\\OneDrive\\Desktop\\KutuphaneAPI\\KutuphaneAPI\\wwwroot\\",
+      "BasePath": "_content/KutuphaneAPI",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ryqu22mfbj",
+      "Integrity": "/XHJ8KBs7ovEXIaG0aGfKOqhj+1/5f11VL1A6a9166E=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\hilal\\OneDrive\\Desktop\\KutuphaneAPI\\KutuphaneAPI\\wwwroot\\index.js",
+      "SourceId": "KutuphaneAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\hilal\\OneDrive\\Desktop\\KutuphaneAPI\\KutuphaneAPI\\wwwroot\\",
+      "BasePath": "_content/KutuphaneAPI",
+      "RelativePath": "index#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "r91vf5ipvi",
+      "Integrity": "0eQJZWgwkUbjE3J2ew8DQGY3cUcxq88Nz8Suw5jRlsU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.js"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "index.css",
+      "AssetFile": "C:\\Users\\hilal\\OneDrive\\Desktop\\KutuphaneAPI\\KutuphaneAPI\\wwwroot\\index.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23611"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"VxbmNgRUFM7afiFslkFIE0BEuwNv0VpnY3jynXOr164=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 11 Jun 2026 11:55:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-VxbmNgRUFM7afiFslkFIE0BEuwNv0VpnY3jynXOr164="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "C:\\Users\\hilal\\OneDrive\\Desktop\\KutuphaneAPI\\KutuphaneAPI\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "29469"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/XHJ8KBs7ovEXIaG0aGfKOqhj+1/5f11VL1A6a9166E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 11 Jun 2026 11:54:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/XHJ8KBs7ovEXIaG0aGfKOqhj+1/5f11VL1A6a9166E="
+        }
+      ]
+    },
+    {
+      "Route": "index.js",
+      "AssetFile": "C:\\Users\\hilal\\OneDrive\\Desktop\\KutuphaneAPI\\KutuphaneAPI\\wwwroot\\index.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "33318"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0eQJZWgwkUbjE3J2ew8DQGY3cUcxq88Nz8Suw5jRlsU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 11 Jun 2026 11:55:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0eQJZWgwkUbjE3J2ew8DQGY3cUcxq88Nz8Suw5jRlsU="
+        }
+      ]
+    },
+    {
+      "Route": "index.lphw02844a.css",
+      "AssetFile": "C:\\Users\\hilal\\OneDrive\\Desktop\\KutuphaneAPI\\KutuphaneAPI\\wwwroot\\index.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23611"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"VxbmNgRUFM7afiFslkFIE0BEuwNv0VpnY3jynXOr164=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 11 Jun 2026 11:55:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lphw02844a"
+        },
+        {
+          "Name": "label",
+          "Value": "index.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-VxbmNgRUFM7afiFslkFIE0BEuwNv0VpnY3jynXOr164="
+        }
+      ]
+    },
+    {
+      "Route": "index.r91vf5ipvi.js",
+      "AssetFile": "C:\\Users\\hilal\\OneDrive\\Desktop\\KutuphaneAPI\\KutuphaneAPI\\wwwroot\\index.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "33318"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0eQJZWgwkUbjE3J2ew8DQGY3cUcxq88Nz8Suw5jRlsU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 11 Jun 2026 11:55:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "r91vf5ipvi"
+        },
+        {
+          "Name": "label",
+          "Value": "index.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0eQJZWgwkUbjE3J2ew8DQGY3cUcxq88Nz8Suw5jRlsU="
+        }
+      ]
+    },
+    {
+      "Route": "index.ryqu22mfbj.html",
+      "AssetFile": "C:\\Users\\hilal\\OneDrive\\Desktop\\KutuphaneAPI\\KutuphaneAPI\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "29469"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/XHJ8KBs7ovEXIaG0aGfKOqhj+1/5f11VL1A6a9166E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 11 Jun 2026 11:54:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ryqu22mfbj"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/XHJ8KBs7ovEXIaG0aGfKOqhj+1/5f11VL1A6a9166E="
+        }
+      ]
+    }
+  ]
+}
